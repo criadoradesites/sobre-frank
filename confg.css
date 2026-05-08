@@ -1,0 +1,279 @@
+body{
+    background: #83C98F;
+}
+#topo{
+    width: 96%;
+    height: 160px;
+    background-color: #26582e;  
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+}
+#logo{
+    background-color: #558d5f;
+    width: 200px;
+    height: 150px;
+    background-image: url(imagens/ocan.png);
+    border-radius: 25px;
+    float: left;
+    margin: 10px 0px 0px 30px;
+}
+h1{
+    font-family: "Segoe UI Black";
+    font-size: 70px;
+    color: #0e241a;
+    text-align: center;
+}
+#foto{
+    width: 96%;
+    height: 200px;
+    background-color: black;
+    background-image: url(imagens/ocean9.png);
+    background-size: 800px;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+}
+#menu ul{
+    padding: 0%;
+    margin: 0%;
+    list-style: none;
+}
+#menu ul li{
+    display: inline;
+}
+#menu ul li a{
+    margin: 5px 10px;
+    padding: 10px 40px 10px 40px;
+    display: inline-block;
+
+    background-color: #a5bba8;
+    color: #282928;
+    text-decoration: none;
+    border-bottom: 3px solid #282928;
+}
+#menu ul li a:hover{
+    background-color: #f1f7f2;
+    color: #282928;
+    border-bottom: 3px solid #282928;
+}
+#principal{
+    width: 96%;
+    height: 530px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+}
+#rodape{
+    width: 96%;
+    height: 40px;
+    background-color: #3deb5a;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+}
+.musicas{
+    width: 96%;
+    height: 200px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 40px;
+    border-radius: 25px;
+    padding: 10px;
+}
+#WhiteFerrari{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#Pyramids{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean6\ \(3\).png);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;  
+}
+#Ivy{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;  
+}
+#Chanel{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean7\ \(2\).jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;   
+}
+#Nights{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+#Seigfried{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+#PinkMatter{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean6\ \(3\).png);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+#PinkWhite{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#Novacane{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean8\ \(2\).jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#Godspeed{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#Lost{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean6\ \(3\).png);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#Nikes{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#ThinkinBoutYou{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean6\ \(3\).png);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px;
+}
+#BeYourself{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+.albuns{
+    width: 96%;
+    height: 200px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 40px;
+    border-radius: 25px;
+    padding: 10px;
+}
+#Blonde{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean4.jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+#channelORANGE{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean6\ \(3\).png);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+#NostalgiaULTRA{
+    width: 200px;
+    height: 200px;
+    background-color: #020202;
+    background-image: url(imagens/ocean10\ \(2\).jpg);
+    border-radius: 10px;
+    float: left;
+    margin: 10px 10px 10px 40px; 
+}
+.outroslancamentos{
+    width: 96%;
+    height: 260px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+}
+.galeria{
+    width: 96%;
+    height: 200px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+.galeria img{
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+.curiosidades{
+    width: 96%;
+    height: 400px;
+    background-color: #cef1d4;
+    margin: 10px 10px 10px 10px;
+    border-radius: 25px;
+    padding: 10px;
+}
